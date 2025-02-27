@@ -1,17 +1,45 @@
 There are some frequently repeated terms that must be defined:
-* **Nutritional decomposition**: kcal, fat, carbs, protein, salt, sugar, fiber and saturated fat
-* **Personal metrics**: date of birth, sex and height
-* **Body metrics**: weight, fat, muscle, and photo list
-* **Fitness goal**: lose weight, gain weight and maintain. Lose/gain modifiers:
-  * **Slow**: 250kcal or 0,25kg a week
-  * **Normal**: 500kcal or 0,5kg a week
-  * **Hard**: 750kcal or 0,75kg a week
-  * **Extreme**: 1000kcal or 1kg a week
-* **Recipe**: name, description, food list, steps, images
-  * **Step**: description, duration 
-* **Profile**: name, email, password, photo, country, personal metrics, level of activity and fitness goal
-* **Food**: nutritional decomposition, type of metric, and brand
-* **Type of metric**: per 100 grams, per 100ml, per serving, per teaspoon, per tablespoon, per coup
-* **Brand**: name, description, photo and country
-* **Type of meal**: name
-* **Meal**: type of meal and list of foods with it's type of metric used and metric value
+
+## Nutritional decomposition
+Refers to kcal, fat, carbs, protein, salt, sugar, fiber and saturated fat.
+
+## Personal metrics
+Refers to the user date of birth, sex and height.
+
+## Body metrics
+Refers to user weight, fat, muscle, and photo list.
+
+## Fitness goal
+Refers to the fitness goal of the user. It can be to lose weight, to gain weight and to maintain weight. Lose/gain weight have the following modifiers:
+* **Slow**: 250kcal or 0,25kg a week
+* **Normal**: 500kcal or 0,5kg a week
+* **Hard**: 750kcal or 0,75kg a week
+* **Extreme**: 1000kcal or 1kg a week
+
+## Recipe 
+Refers to a recipe with a name, description, food list, steps and images.
+A **Step** consist of a description and a duration .
+
+## Profile
+Refers to the user name, email, password, photo, country, personal metrics, level of activity and fitness goal
+
+## Food
+Food is an application item which contains a nutritional decomposition, type of metric, and brand
+
+## Type of metric
+Refers to the type of metric to use for a food serving. It can be dynamic, however it can be defined an initial list consisting of:
+* Per 100 grams
+* Per 100ml
+* Per serving
+* Per teaspoon
+* Per tablespoon
+* Per cup
+
+## Brand
+Refers to the brand of any food. It consists of a name, description, photo and country.
+
+## Meal
+Refers to a daily meal, like breakfast, lunch, dinner, etc. It consists of a type of meal and list of foods with it's type of metric used and metric value.
+
+## Type of meal
+Refers to the type of a meal. It consists of just a name.
