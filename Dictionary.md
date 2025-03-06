@@ -24,10 +24,10 @@ A **Step** consist of a description and a duration .
 Refers to the user name, email, password, photo, country, personal metrics, level of activity and fitness goal
 
 ## Food
-Food is an application item which contains a name, a brand, a [nutritional decomposition](#nutritional-decomposition), and a list of portions
+Food is an application item which contains a name, a [brand](#brand), a [nutritional decomposition](#nutritional-decomposition), and a list of [portions](#portion)
 
-## Type of metric
-Refers to the type of metric to use for a food serving. It can be dynamic, however it can be defined an initial list consisting of:
+## Portion
+Refers to the type of portion to use for a food serving. It can be dynamic, however it can be defined an initial list consisting of:
 * Per 100 grams
 * Per 100ml
 * Per serving
