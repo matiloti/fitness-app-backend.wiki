@@ -1,7 +1,7 @@
 There are some frequently repeated terms that must be defined:
 
 ## Nutritional decomposition
-Refers to kcal, fat, carbs, protein, salt, sugar, fiber and saturated fat.
+Refers to the ammount of kcal, fat, carbs, protein, salt, sugar, fiber and saturated fat in a specified unit (per 100 grams or per 100ml).
 
 ## Personal metrics
 Refers to the user date of birth, sex and height.
@@ -24,7 +24,7 @@ A **Step** consist of a description and a duration .
 Refers to the user name, email, password, photo, country, personal metrics, level of activity and fitness goal
 
 ## Food
-Food is an application item which contains a nutritional decomposition, type of metric, and brand
+Food is an application item which contains a name, a brand, a [nutritional decomposition](#nutritional-decomposition), and a list of portions
 
 ## Type of metric
 Refers to the type of metric to use for a food serving. It can be dynamic, however it can be defined an initial list consisting of:
