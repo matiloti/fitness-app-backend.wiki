@@ -23,7 +23,10 @@ Refers to the type of portion that is available to use for a food item, for exam
 * Per cup (250ml)
 
 ## Profile
-Refers to the user name, email, password, photo, country, [profile metrics](#profile-metrics), [default activity level](#activity-level) and [fitness goal](#fitness-goal).
+Refers to the user name, email, password, photo, [country](#country), [profile metrics](#profile-metrics), [default activity level](#activity-level) and [fitness goal](#fitness-goal).
+
+## Country
+Refers to one of the 195 countries of the world.
 
 ## Profile metrics
 Refers to these three fixed metrics of the user: date of birth, sex and height.
