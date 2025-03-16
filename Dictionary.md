@@ -1,7 +1,7 @@
 There are some frequently repeated terms that must be defined:
 
 ## Food
-Food is an application item which contains a name, a [category](#category), a [brand](#brand), a [nutritional decomposition](#nutritional-decomposition), and a list of [portions](#portion).
+Food is an application item which contains a name, a [category](#category), a [brand](#brand), one or more [nutritional decompositions](#nutritional-decomposition), and a list of [portions](#portion).
 
 ## Standard portion size
 Standard portion size refers to:"per 100g" or "per 100ml".
