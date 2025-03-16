@@ -8,4 +8,4 @@
 
 **PDF version of the Wiki**
 
-🟢 [Fitness app v1.0.pdf](https://github.com/user-attachments/files/19009083/Fitness.app.v1.0.pdf)
+🟢 [Fitness app v1.0.pdf](https://github.com/user-attachments/files/19009083/Fitness.app.v1.0.pdf) (outdated)
