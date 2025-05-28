@@ -6,4 +6,5 @@ First, I see that I went for dividing issues in CRUDs, which is not very agile f
 Although this project is for self-development purposes (at least at the moment), I should also train my consultant developer skills of delivery. Furthermore, learning how to manage and prioritize tasks in this project will ease my path to Technical Leader or Project Manager.
 
 Next steps for this days:
-1. Reorganise Kanban board and apply vertical slicing in order to define issues
+1. To finish Wiki
+2. To reorganise Kanban board and apply vertical slicing in order to define issues
